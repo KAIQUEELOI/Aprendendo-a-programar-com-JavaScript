@@ -1,0 +1,3 @@
+// Pesquise sobre o uso do CommonJS e Módulos JavaScript nos últimos 5 anos.//
+
+/**Nos últimos cinco anos, o uso de CommonJS tem diminuído enquanto os módulos JavaScript (ESModules/ESM) se tornaram padrão recomendado, especialmente em novos projetos. CommonJS foi amplamente usado no Node.js devido à ausência de suporte aos módulos ES nas versões antigas, mas a partir de 2020 o suporte aos ESModules foi consolidado na plataforma, tornando possível utilizar a sintaxe import e export nativamente */
