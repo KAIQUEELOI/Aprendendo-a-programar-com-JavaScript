@@ -19,11 +19,8 @@
     return n4/2
  }
 
- function exponeciar(base, exp){
+ function exponecial(base, exp){
     return Math.pow(base, exp)
  }
 
- module.exports = {
-  somaEmCinco,
-  subtracaoEmCinco,multiplicar,dividir,exponenciar
-};
+ 
